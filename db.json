@@ -1,0 +1,43 @@
+{
+  "jobs": [
+    {
+      "title": "Frontend Developer",
+      "company": "Tech Corp",
+      "salary": "69983",
+      "job_summary": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit omnis officiis hic saepe! Labore, itaque placeat blanditiis, ullam aperiam ut assumenda quos id quasi possimus adipisci fugiat atque illo sunt.",
+      "tags": [
+        "React",
+        "JavaScript"
+      ],
+      "uniqueId": "1",
+      "image": "blob:http://localhost:5174/7c737704-2176-4b04-878a-ab8de7b5a531",
+      "id": "1"
+    },
+    {
+      "title": "Backend Developer",
+      "company": "mitv guru",
+      "salary": "23000",
+      "job_summary": "grrrrrrr",
+      "tags": [
+        "NOLLYWOOD",
+        "Graphics design"
+      ],
+      "uniqueId": "a1233",
+      "image": "blob:http://localhost:5174/5fd4b106-56f8-40ab-a755-36773cab255b",
+      "id": "2"
+    },
+    {
+      "title": "adeolyin",
+      "company": "PHCB",
+      "salary": "45000",
+      "job_summary": "YES WE ARE",
+      "tags": [
+        "HEALTH",
+        "WHO"
+      ],
+      "uniqueId": "8141",
+      "image": "blob:http://localhost:5174/c30e3e7e-7f01-4d9c-8896-e783c17adefe",
+      "id": "8141"
+    }
+  ]
+}

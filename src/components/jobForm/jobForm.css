@@ -1,0 +1,104 @@
+.generalFormContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(137, 43, 226, 0.048);
+}
+
+.formContainer {
+  border: thin solid grey;
+  padding: 5px;
+  width: 800px;
+  border-radius: 10px;
+}
+
+.formContainer input {
+  background-color: rgba(233, 225, 225, 0.39);
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  color: rgba(12, 9, 9, 0.767);
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  width: 786px;
+}
+
+.formContainer .form p {
+  font-family: Poppins, sans-serif;
+  font-weight: 800;
+  font-size: 12px;
+  margin-bottom: 3px;
+  color: rgb(107, 88, 88);
+  font-style: normal;
+}
+
+.formContainer p {
+  font-family: Poppins, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: oblique;
+  color: rgb(1, 41, 1);
+}
+
+.formContainer h1 {
+  font-family: Poppins, sans-serif;
+  font-weight: 800;
+  color: rgb(11, 17, 1);
+  display: flex;
+  justify-content: center;
+}
+
+.formContainer .form textarea {
+  width: 400px;
+  height: 100px;
+  padding: 5px;
+  border-radius: 5px;
+  color: rgba(19, 16, 16, 0.87);
+  font-family: Poppins, sans-serif;
+  font-weight: bold;
+  font-size: 13px;
+  outline: thin solid gray;
+  border: none;
+  background-color: rgba(233, 225, 225, 0.39);
+}
+
+.formContainer .form .tag input {
+  display: inline-block;
+  margin: 10px 0;
+  /* background-color: aquamarine; */
+}
+
+.formContainer .form .check {
+  /* display: flex; */
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* gap: 0; */
+  /* margin-l: -400px; */
+}
+.formContainer .form .check #isChecked {
+  margin-left: -380px;
+  margin-top: 20px;
+  height: 20px;
+  /* margin-bottom: -42px; */
+}
+.formContainer .form .check #isChecked p {
+  margin-top: -33px;
+}
+.formContainer .form button{
+    width: 100%;
+    padding:10px ;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color:rgba(233, 225, 225, 0.39) ;
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: rgb(39, 38, 38);
+}
+
+.formContainer .form button:hover{
+    background-color: green;
+    color: #fff;
+}
